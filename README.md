@@ -5,7 +5,7 @@ An interactive Power BI dashboard analyzing a 630-respondent survey of data prof
 ## Dashboard Preview
 
 
-<img width="1072" height="601" alt="image" src="https://github.com/user-attachments/assets/0054a98d-ac8c-4322-a7eb-92aedf1110f5" />
+<img width="1067" height="598" alt="image" src="https://github.com/user-attachments/assets/2a791f78-3c0a-473b-a6ef-1d0fc6742fda" />
 
 
 ## What It Covers
